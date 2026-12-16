@@ -288,3 +288,4 @@ RunDateTime,TimeWindow,SourcesQueried,NewCandidates,NewAccepted,NewReviewQueue,N
 2026-12-10 11:09,since 2026-12-09,Crossref API (metadata),400,9,378,Deterministic V1 run
 2026-12-14 10:33,since 2026-12-10,Crossref API (metadata),400,14,373,Deterministic V1 run
 2026-12-15 16:30,since 2026-12-14,Crossref API (metadata),400,6,377,Deterministic V1 run
+2026-12-16 10:08,since 2026-12-15,Crossref API (metadata),400,5,374,Deterministic V1 run
